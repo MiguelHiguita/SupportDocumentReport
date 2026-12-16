@@ -1,0 +1,8 @@
+openpyxl
+pandas
+psutil
+python-dotenv
+pywin32
+selenium
+tkcalendar
+undetected-chromedriver
